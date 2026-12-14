@@ -1,0 +1,15 @@
+{
+  "name": "autoschool-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Новий сайт автошколи (autoschool.co.ua): статичний, швидкий, адаптивний",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "serve": "node tools/serve.mjs",
+    "dev": "node build.mjs && node tools/serve.mjs"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.12"
+  }
+}
