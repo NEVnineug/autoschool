@@ -13,4 +13,4 @@ const body = `<section class="notfound">
   </div>
 </section>`;
 
-export default () => page({ title: 'Сторінку не знайдено — Автошкола', description: 'Сторінку не знайдено.', path: '404.html', body }).replace('<head>', '<head>\n<meta name="robots" content="noindex">\n<base href="/">');
+export default () => page({ title: 'Сторінку не знайдено — Автошкола', description: 'Сторінку не знайдено.', path: '404.html', body }).replace('<head>', '<head>\n<meta name="robots" content="noindex">');
